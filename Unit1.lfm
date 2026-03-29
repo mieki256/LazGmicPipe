@@ -1,0 +1,138 @@
+object Form1: TForm1
+  Left = 358
+  Height = 600
+  Top = 250
+  Width = 800
+  Caption = 'LazGmicPipe - G''MIC CLI Pipe Interface Demo'
+  ClientHeight = 600
+  ClientWidth = 800
+  LCLVersion = '4.4.0.0'
+  object ButtonOpenImage: TButton
+    Left = 16
+    Height = 25
+    Top = 8
+    Width = 90
+    AutoSize = True
+    Caption = 'Open Image'
+    TabOrder = 0
+    OnClick = ButtonOpenImageClick
+  end
+  object EditGmicPath: TEdit
+    Left = 120
+    Height = 23
+    Top = 44
+    Width = 576
+    Anchors = [akTop, akLeft, akRight]
+    TabOrder = 1
+    Text = 'D:\home2\bin\gmic_cli'
+  end
+  object Label1: TLabel
+    Left = 16
+    Height = 15
+    Top = 44
+    Width = 96
+    Caption = 'gmic.exe Location'
+  end
+  object ButtonSelGmicDir: TButton
+    Left = 701
+    Height = 23
+    Top = 44
+    Width = 35
+    Anchors = [akTop, akRight]
+    Caption = '...'
+    TabOrder = 2
+    OnClick = ButtonSelGmicDirClick
+  end
+  object Label2: TLabel
+    Left = 16
+    Height = 15
+    Top = 80
+    Width = 89
+    Caption = 'G''MIC Command'
+  end
+  object EditFilePath: TEdit
+    Left = 192
+    Height = 23
+    Top = 8
+    Width = 544
+    Anchors = [akTop, akLeft, akRight]
+    TabOrder = 3
+  end
+  object Panel1: TPanel
+    Left = 16
+    Height = 312
+    Top = 136
+    Width = 770
+    Anchors = [akTop, akLeft, akRight, akBottom]
+    BevelColor = clBlack
+    ClientHeight = 312
+    ClientWidth = 770
+    Color = 3223857
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 4
+    object Image1: TImage
+      Left = 1
+      Height = 310
+      Top = 1
+      Width = 768
+      Align = alClient
+      Proportional = True
+      Stretch = True
+    end
+  end
+  object ButtonRun: TButton
+    Left = 584
+    Height = 48
+    Top = 80
+    Width = 200
+    Anchors = [akTop, akRight]
+    Caption = 'Execute'
+    TabOrder = 5
+    OnClick = ButtonRunClick
+  end
+  object Memo1: TMemo
+    Left = 16
+    Height = 130
+    Top = 456
+    Width = 768
+    Anchors = [akLeft, akRight, akBottom]
+    ScrollBars = ssAutoBoth
+    TabOrder = 6
+  end
+  object ButtonReload: TButton
+    Left = 112
+    Height = 25
+    Top = 8
+    Width = 75
+    Caption = 'Reload'
+    TabOrder = 7
+    OnClick = ButtonReloadClick
+  end
+  object ComboBoxGmicCommand: TComboBox
+    Left = 120
+    Height = 23
+    Top = 80
+    Width = 456
+    Anchors = [akTop, akLeft, akRight]
+    ItemHeight = 15
+    ItemIndex = 0
+    Items.Strings = (
+      'blur 5.0'
+      'blur y,10%'
+      'fx_glow 6,7,0'
+      'cl_comic 0,2,0,1,1,15,15,1,10,20,6,2,0,0,0,0,0,0,50,50'
+      'cartoon 3,200,20,0.25,1.5,8'
+      'fx_boxfitting 3,0,0.25,2,0'
+    )
+    TabOrder = 8
+    Text = 'blur 5.0'
+  end
+  object OpenDialog1: TOpenDialog
+    Left = 760
+  end
+  object SelectDirectoryDialog1: TSelectDirectoryDialog
+    Left = 760
+    Top = 48
+  end
+end
